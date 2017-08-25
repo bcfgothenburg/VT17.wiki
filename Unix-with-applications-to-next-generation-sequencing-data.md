@@ -1,3 +1,7 @@
+### Course: VT17 Unix with applications to next generation sequencing data (SC00025)
+<hr>
+
+
 Some exercises for the course:
 
   * [Warm up exercises](https://github.com/bcfgothenburg/VT17/wiki/Unix-II:-Warm-up-exercises) 
@@ -5,6 +9,4 @@ Some exercises for the course:
   * [Disease causing mutations](https://github.com/bcfgothenburg/VT17/wiki/Unix-IV:-Disease-causing-mutations) 
   * [Attempt or murder?](https://github.com/bcfgothenburg/VT17/wiki/Unix-V:-Attempt-of-murder%3F) 
 
-<hr>
 
-### Course: VT17 Unix with applications to next generation sequencing data (SC00025)
