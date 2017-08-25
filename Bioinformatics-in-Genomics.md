@@ -1,5 +1,4 @@
 ### Course: VT17 Bioinformatics in Genomics (SC00027)
-
 <hr>
 
 Some exercises for the course:
