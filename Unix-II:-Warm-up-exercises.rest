@@ -104,9 +104,9 @@ Donwload `Tonsils.tgz <https://github.com/bcfgothenburg/Courses/blob/master/Unix
 
 ..........................
 
-Next: `Unix III: NGS data quality <https://github.com/bcfgothenburg/Courses/wiki/Unix-III:-NGS-data-quality>`_
+Next: `Unix III: NGS data quality <https://github.com/bcfgothenburg/VT17/wiki/Unix-III:-NGS-data-quality>`_
 ..............................................................................................................
-Previous: `Unix I: Connecting to the server <https://github.com/bcfgothenburg/Courses/wiki/Unix-I:-Connecting-to-the-server>`_
+Previous: `Unix I: Connecting to the server <https://github.com/bcfgothenburg/VT17/wiki/Unix-I:-Connecting-to-the-server>`_
 ....................................................................................................................................
 
 
