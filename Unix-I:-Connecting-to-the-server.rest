@@ -23,6 +23,6 @@ Connect to the server using the account name and password handed in during the p
 
 .................
 
-Next: `Unix II: Warm up exercises <https://github.com/bcfgothenburg/VT17/Wiki/Unix-II:-Warm-up-exercises>`_
+Next: `Unix II: Warm up exercises <https://github.com/bcfgothenburg/VT17/wiki/Unix-II:-Warm-up-exercises>`_
 ..............................................................................................................
 
