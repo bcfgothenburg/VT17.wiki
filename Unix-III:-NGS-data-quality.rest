@@ -1,0 +1,65 @@
+Course: VT17 Unix with applications to next generation sequencing data (SC00025)
+................................................................................
+
+**In this exercise, we are going to inspect some NGS raw data to determine if the data is of good quality**
+
+Copy ``brain_1.fastq.gz`` and ``brain_2.fastq.gz`` from ``/home/marcela/unix/files``
+
+Have a look at the files.
+
+As a quick reminder, fastq files look like this (a more thorough description `here`_).
+
+::
+
+        @ERR030882.1 HWI-BRUNOP16X_0001:3:1:3055:1085#0/1
+        NNTCAAGTTTCCGTTTTAAACACCTCTTCCTGTGTGGCTCGCTTGTTTTC
+        +
+        ##(('(((''1,-.-33348FFFFFFFFFF,8/1/77777FFFFFFFF<<
+
+**Q1. How many reads are there in Read1 and Read2?**
+
+Let's look at the quality. 
+
+Remember that the fourth row indicates the quality of the sequence read.
+``#`` indicates a low nucleotide quality (=2).
+
+If we say that sequences with more than 20 consecutive ``#``'s are bad quality reads,
+
+**Q2. Which is the percetage of bad quality reads, for both Read1 and Read2?**
+
+To inspect the overall quality of the sequences,
+we will use `FastQC`_, which is already installed in the server. To know how to use the tool run::
+
+ % fastqc -h 
+
+Open the ``html`` reports and have a quick look::
+
+ % firefox name_of_the_file &
+
+Now filter the sequences with ``fastq_quality_filter``, a program from the
+`FASTX-Toolkit`_. Use the following settings:
+
+        - Minimum quality score to keep: 20
+        - Minimum percent of bases that must have 20 qualtiy: 50
+        - -Q 33
+
+**Q3. How many reads do you have now?**
+
+
+Run ``fastQC`` on the filtered files and compare their quality to the quality of the raw files.
+
+**Q4. What do you think about the quality of the data**
+
+
+...................
+ 
+Next: `Unix IV: Disease causing mutations <https://github.com/bcfgothenburg/VT17/wiki/Unix-IV:-Disease-causing-mutations>`_
+.......................................................................................................................................
+
+Previous: `Unix II: Warm up exercises <https://github.com/bcfgothenburg/VT17/wiki/Unix-II:-Warm-up-exercises>`_
+..................................................................................................................
+
+.. _FastQC: http://www.bioinformatics.babraham.ac.uk/projects/fastqc/
+.. _here: https://en.wikipedia.org/wiki/FASTQ_format
+.. _FASTX-Toolkit: http://hannonlab.cshl.edu/fastx_toolkit/commandline.html
+
