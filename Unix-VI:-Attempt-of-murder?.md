@@ -2,7 +2,7 @@
 
 **In this exercise you will do a phylogenetic analysis to determine if there is
 enough evidence to support an attempt of murder. The data and the whole story can be
-found in this** `article`_. **You will also practice how to install some software**
+found in this [article](http://www.ncbi.nlm.nih.gov/pubmed/12388776). You will also practice how to install some software**
 
 Copy the ``rt.fa`` file from ``/home/marcela/unix/files``, this contains HIV sequences from the RT gene (reverse
 transcriptase). Each sequence reflects the origin of the clone:
@@ -13,8 +13,8 @@ transcriptase). Each sequence reflects the origin of the clone:
  - LA = Lafayette area (a suburb somewhere in the USA)
 ```
 
-The first thing we need to do is to install `Clustalw2`_, a program that will help us
-to align the sequences, so we can identify any differences. Go to the programs webpage and download ``clustalw-2.1.tar.gz``:
+The first thing we need to do is to install [Clustalw2](http://clustal.org/download/current/), a program that will help us
+to align the sequences, so we can identify any differences. Google for it and download installation package ``clustalw-2.1.tar.gz``, you can manually download it to your computer or:
 
 ```
 wget http://clustal.org/download/current/clustalw-2.1.tar.gz
@@ -26,8 +26,8 @@ tar xvzf clustalw-2.1.tar.gz
 cd clustalw-2.1
 ```
 
-and read the README file, where usually instructions for installing the program are saved.
-For some programs there is a INSTALL file:
+Read the README file, where usually instructions for installing the program are saved.
+(For some programs there is a INSTALL file):
 
 ```
 more README
@@ -35,8 +35,10 @@ more README
 
 After having an idea of how the installation should be done, type the following::
 
- ./configure --prefix=/path_to_where_you_want_to_install_clustalw2/clustal-omega-1.2.1
+```
+./configure --prefix=/path_to_where_you_want_to_install_clustalw2/clustal-omega-1.2.1
   make
+```
 
 We use ``--prefix`` here because we don't have permissions in this server to make global installations, so we are installing the program in our directory.
 
@@ -63,12 +65,12 @@ Once you have run the tool, you will get an alignment file: ``rt.aln``.
 Have a look at the file. You will notice that it is a little difficult to make any conclusions, so let's look at the data in a more graphic way. In this case, we will use ``figtree``:
 
 ```
-% figtree &
+figtree &
 ```
 
 Open the dendogram: ``rt.dnd`` within FigTree. Now you have a phylogenetic representation of the analyzed samples (how they are related genetically). 
 
-However it is still a little difficult to interpret. Let's modify the name of the sequences in the original file(``rt.fa``), from:
+However it is still a little difficult to interpret due to the sample names. Let's modify the name of the sequences in the original file (``rt.fa``), from:
 
 ```
 >gi|24209939|gb|AY156734.1| HIV-1 clone P1.BCM.RT from USA reverse transcriptase (pol) gene, partial cds
@@ -86,9 +88,6 @@ in ``FigTree``.
 
 ***
 
-Previous: `Unix IV: Disease causing mutations <https://github.com/bcfgothenburg/VT17/wiki/Unix-IV:-Disease-causing-mutations>`_
-............................................................................
+### Previous: [Unix V: Disease causing mutations](https://github.com/bcfgothenburg/VT17/wiki/Unix-V:-Disease-causing-mutations) 
 
-.. _article: http://www.ncbi.nlm.nih.gov/pubmed/12388776
-.. _Clustalw2: http://clustal.org/download/current/
-.. _FigTree: http://tree.bio.ed.ac.uk/software/figtree/
+
