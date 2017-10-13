@@ -84,4 +84,4 @@ Once you are done, you can run ``multiqc`` on the ``FastQScreen`` to gather your
 
 ***
 ### Next: [QC III: Quality filtering](https://github.com/bcfgothenburg/VT17/wiki/QC-III:-Quality-filtering)
-### Previous: [QC II: Quality check](https://github.com/bcfgothenburg/VT17/wiki/QC-II:-Quality-check)
+### Previous: [QC I: Intro](https://github.com/bcfgothenburg/HT17/wiki/QC-I:-Intro)
