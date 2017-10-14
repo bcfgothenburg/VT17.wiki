@@ -32,5 +32,5 @@ Run ``multiqc -h`` to know how to run the tool. Run it and inspect the output fi
 
 
 ***
-### Next: [QC III: Library composition](https://github.com/bcfgothenburg/VT17/wiki/QC-III:-Library-composition)
+### Next: [QC III: Library composition](https://github.com/bcfgothenburg/HT17/wiki/QC-III:-Library-composition)
 ### Previous: [QC I: Intro](https://github.com/bcfgothenburg/HT17/wiki/QC-I:-Intro)
