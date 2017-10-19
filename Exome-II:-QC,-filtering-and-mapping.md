@@ -5,20 +5,20 @@ Due to limit in time, we will be working with chr11. The control sample has alre
 while the patient sample was only mapped. You will be in charge of running the last steps of the analysis for the 
 patient sample. 
 
-The data was trimmed using **``$trim_galore``**:
+The data was trimmed using **``$trim_galore``** (DON'T RUN!):
 
 ```
 time $trim_galore  -q 20 --phred33 --fastqc  --gzip --length 20 \
 --paired Fastq/AS_2.chr11.R1.fastq.gz  Fastq/AS_2.chr11.R2.fastq.gz  
 ```
-Then, the trimmed data was mapped towards ``$chr11_ref`` using ``bwa mem``. :
+Then, the trimmed data was mapped towards ``$chr11_ref`` using ``bwa mem`` (DON'T RUN!):
 
 ```
 time bwa mem $chr11_ref \
 TrimGalore/AS_2.chr11.R1_val_1.fq.gz TrimGalore/AS_2.chr11.R2_val_2.fq.gz | \
 samtools view  -Sb -o Alignment/AS_2.bwa.bam - &
 ```
-Metadata was added with ``$picard`` and then sorted and indexed with ``samtools``.
+Metadata was added with ``$picard`` and then sorted and indexed with ``samtools`` (DON'T RUN!).
 
 ```
 time samtools sort -o Alignment/AS_2.bwa.sort.bam Alignment/AS_2.bwa.bam 
