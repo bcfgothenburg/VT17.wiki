@@ -13,6 +13,7 @@ time $trim_galore -q 20 --phred33 --fastqc --gzip --length 20 \
 ```
 
 >Q. How does the quality look like, before and after trimming? How many reads were trimmed for both the control and the patient sample?
+
 Then, the trimmed data was mapped towards ``$chr11_ref`` using ``bwa mem`` **(DON'T RUN!)**:
 
 ```
