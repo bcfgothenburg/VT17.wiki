@@ -11,6 +11,8 @@ The data was trimmed using **``$trim_galore``** **(DON'T RUN!)**:
 time $trim_galore -q 20 --phred33 --fastqc --gzip --length 20 \
 --paired Fastq/AS_2.chr11.R1.fastq.gz Fastq/AS_2.chr11.R2.fastq.gz  
 ```
+
+>Q. How does the quality look like, before and after trimming? How many reads were trimmed for both the control and the patient sample?
 Then, the trimmed data was mapped towards ``$chr11_ref`` using ``bwa mem`` **(DON'T RUN!)**:
 
 ```
@@ -36,7 +38,7 @@ time java -jar $picard AddOrReplaceReadGroups \
 samtools index Alignment/AS_2.bwa.sort.fix.bam
 ```
 
->Q. How does the quality look like, before and after trimming? How many reads were trimmed for both the control and the patient sample?
+
 
 ***
 ### Next: [Exome III: Alignment processing and variant discovery](https://github.com/bcfgothenburg/HT17/wiki/Exome-III:-Alignment-processing-and-variant-discovery)
