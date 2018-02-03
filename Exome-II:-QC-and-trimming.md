@@ -65,3 +65,7 @@ Open the report file from the trimmed data ``multiqc_report_trim.html``.
 >Q. Is there any improvement on the data quality after filtering?. How many sequences were removed and why?
 What other trimming strategies would be suitable for any sequencing data?
 
+
+***
+### Next: [ExomeIII: Mapping to a reference genome](https://github.com/bcfgothenburg/VT17/wiki/Exome-III:-Mapping-to-a-reference-genome)
+### Previous: [Exome I: Introduction](https://github.com/bcfgothenburg/VT17/wiki/Exome-I:-Introduction)
