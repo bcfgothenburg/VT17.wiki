@@ -40,5 +40,6 @@ Open ``multiqc_report_mkdup_bam.html`` and compare it with the report from the r
 ***
 ### Next: [ChIPseq IV: Library enrichment](https://github.com/bcfgothenburg/VT17/wiki/ChIPseq-IV:-Library-enrichment)
 ### Previous: [ChPseq II: Experiment and sequencing QC](https://github.com/bcfgothenburg/VT17/wiki/ChIPseq-II:-Experiment-and-sequencing-QC)
-
+***
+_Created by Marcela Dávila and Santhilal Subashi_
 
