@@ -198,5 +198,6 @@ plotCounts(dds, gene="ENSG00000178752", intgroup="condition")
 ***
 ### Next: [RNAseq IV: Functional analysis](https://github.com/bcfgothenburg/VT17/wiki/RNAseq-IV:-Functional-analysis)
 ### Previous: [RNAseq II: QC and data preprocessing](https://github.com/bcfgothenburg/VT17/wiki/RNAseq-II:-QC-and-data-preprocessing)
-
+***
+_Created by Marcela Dávila_
 
