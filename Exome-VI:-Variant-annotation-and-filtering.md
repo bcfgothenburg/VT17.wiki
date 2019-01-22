@@ -81,3 +81,5 @@ you may want to load ``AS_2.gatk.raw.flag.vcf``, ``AS_ctrl.gatk.raw.flag.vcf``, 
 ### Next: [Exome VII: Ingenuity Variant Analysis](https://github.com/bcfgothenburg/VT17/wiki/Exome-VII:-Ingenuity-Variant-Analysis)
 ### Previous: [Exome V: Variant calling](https://github.com/bcfgothenburg/VT17/wiki/Exome-V:-Variant-calling)
 
+***
+_Created by Marcela Dávila_
