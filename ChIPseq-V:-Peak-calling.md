@@ -158,3 +158,5 @@ Open the ``XXX.rmdup.wo_black.peak.pdf`` files.
 ***
 ### Next: [ChIPseq VI: Motif analysis](https://github.com/bcfgothenburg/VT17/wiki/ChIPseq-VI:-Motif-analysis)
 ### Previous: [ChIPseq IV: Library enrichment](https://github.com/bcfgothenburg/VT17/wiki/ChIPseq-IV:-Library-enrichment)
+***
+_Created by Marcela Dávila and Santhilal Subashi_
