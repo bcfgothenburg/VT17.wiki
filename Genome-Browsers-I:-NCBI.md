@@ -131,5 +131,6 @@ Download the list of genes
 
 ***
 ### Next: [Genome Browsers II: UCSC](https://github.com/bcfgothenburg/VT17/wiki/Genome-Browsers-II:-UCSC)
-
+***
+_Created by Marcela Dávila and Tore Samuelsson_
 
