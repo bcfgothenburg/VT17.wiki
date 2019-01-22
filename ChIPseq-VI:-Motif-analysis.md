@@ -39,4 +39,5 @@ Now, go back to Meme-ChIP and submit the sequences. As input motifs, select ``Eu
 ### Next: [ChIPseq VII: Functional analysis](https://github.com/bcfgothenburg/VT17/wiki/ChIPseq-VII:-Functional-analysis)
 
 ### Previous: [ChIPseq V: Peak calling](https://github.com/bcfgothenburg/VT17/wiki/ChIPseq-V:-Peak-calling)
-
+***
+_Created by Marcela Dávila and Santhilal Subashi_
