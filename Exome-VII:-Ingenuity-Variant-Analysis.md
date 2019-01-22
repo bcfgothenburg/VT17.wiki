@@ -13,3 +13,5 @@ Instructions will be given on-site.
 
 ***
 ### Previous: [Exome VI: Variant annotation and filtering](https://github.com/bcfgothenburg/VT17/wiki/Exome-VI:-Variant-annotation-and-filtering)
+***
+_Created by Marcela Dávila_
