@@ -108,5 +108,5 @@ Next: `Unix III: NGS data quality <https://github.com/bcfgothenburg/VT17/wiki/Un
 ..............................................................................................................
 Previous: `Unix I: Connecting to the server <https://github.com/bcfgothenburg/VT17/wiki/Unix-I:-Connecting-to-the-server>`_
 ....................................................................................................................................
-
+*Created by Marcela Dávila*
 
