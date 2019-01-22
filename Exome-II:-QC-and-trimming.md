@@ -69,3 +69,5 @@ What other trimming strategies would be suitable for any sequencing data?
 ***
 ### Next: [ExomeIII: Mapping to a reference genome](https://github.com/bcfgothenburg/VT17/wiki/Exome-III:-Mapping-to-a-reference-genome)
 ### Previous: [Exome I: Introduction](https://github.com/bcfgothenburg/VT17/wiki/Exome-I:-Introduction)
+***
+_Created by Marcela Dávila_
