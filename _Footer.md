@@ -1,1 +1,0 @@
-Created by: Malin Östensson, Jari Martikainen and Marcela Dávila
