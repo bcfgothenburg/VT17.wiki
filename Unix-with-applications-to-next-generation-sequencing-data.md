@@ -10,4 +10,3 @@ Some exercises for the course:
   * [Disease causing mutations](https://github.com/bcfgothenburg/VT17/wiki/Unix-IV:-Disease-causing-mutations) 
   * [Attempt or murder?](https://github.com/bcfgothenburg/VT17/wiki/Unix-V:-Attempt-of-murder%3F) 
 
-
