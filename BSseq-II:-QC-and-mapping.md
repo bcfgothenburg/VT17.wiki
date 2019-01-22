@@ -76,4 +76,5 @@ Look for regions with coverage and make a note since this could be probable meth
 ***
 ### Next: [BSseq III: Extraction and filtering](https://github.com/bcfgothenburg/VT17/wiki/BSseq-III:-Extraction-and-filtering)
 ### Previous: [BSseq I: Introduction](https://github.com/bcfgothenburg/VT17/wiki/BSseq-I:-Introduction)
-
+***
+_Created by Marcela Dávila and Martina Olsson_
