@@ -55,5 +55,6 @@ Upload `VL_vs_Ctrl_DE.txt` and perform a ``Core analysis``
 
 ***
 ### Previous: [RNAseq III: Differential expression analysis](https://github.com/bcfgothenburg/VT17/wiki/RNAseq-III:-Differential-expression-analysis)
-
+***
+_Created by Katarina Truvé and Marcela Dávila_
 
