@@ -22,4 +22,5 @@ Now that you have the targeted genes. Perform a functional analysis using two of
 ***
 
 ### Previous: [ChIPseq VI: Peak calling](https://github.com/bcfgothenburg/VT17/wiki/ChIPseq-VI:-Motif-analysis)
-
+***
+_Created by Marcela Dávila and Santhilal Subash_
