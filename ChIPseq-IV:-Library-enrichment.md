@@ -100,4 +100,5 @@ Open ``XXX.rmdup.wo_black.gene.pdf`` and ``XXX.rmdup.wo_black.TSS.pdf``. [Here](
 ***
 ### Next: [ChIPseq V: Peak calling](https://github.com/bcfgothenburg/VT17/wiki/ChIPseq-V:-Peak-calling)
 ### Previous: [ChPseq II: Alignment preprocessing](https://github.com/bcfgothenburg/VT17/wiki/ChIPseq-III:-Alignment-preprocessing)
-
+***
+_Created by Marcela Dávila and Santhilal Subashi_
