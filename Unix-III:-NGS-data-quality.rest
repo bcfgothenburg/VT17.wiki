@@ -63,3 +63,4 @@ Previous: `Unix II: Warm up exercises <https://github.com/bcfgothenburg/VT17/wik
 .. _here: https://en.wikipedia.org/wiki/FASTQ_format
 .. _FASTX-Toolkit: http://hannonlab.cshl.edu/fastx_toolkit/commandline.html
 
+*Created by Marcela Dávila*
